@@ -6,7 +6,7 @@ The 10s data files that are stored in the incoming folder need a header. We are 
 
 HNET\_[site]\_[instrument]\_Flag for Flag columns
 
-HNET\_[site]\_[instrument]_[channel]_[unit] for measurement columns
+HNET\_[site]\_[instrument]\_[channel]\_[unit] for measurement columns
 
 The actual information extracted from the header are:
 * instrument
