@@ -2,6 +2,22 @@
 
 The system reads the incoming files as they arrive and uses the incoming data folder as indicator for the site (e.g. incoming/UHCBH_DAQFactory will result in data points for site 482010570 (UH Clear Broke Highschool).
 
+The 10s data files that are stored in the incoming folder need a header. We are using the header information to store the data under a schema. We expect columns for flags and measurements(channels). The format for the header is as follows:
+
+HNET\_[site]\_[instrument]\_Flag for Flag columns
+
+HNET\_[site]\_[instrument]_[channel]_[unit] for measurement columns
+
+The actual information extracted from the header are:
+* instrument
+* channel
+
+The rest of the header is not directly used but *must* exists. The data will be stored under the instrument (each instrument will have a flag that is applied to all channels). 
+
+
+
+
+
 We will use the flags as reported in the 10s data files. 
 
 In addition, the system checks certain measurements and flags them with a 9(N):
