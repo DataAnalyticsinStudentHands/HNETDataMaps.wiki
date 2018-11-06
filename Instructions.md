@@ -19,7 +19,7 @@ About:  Site location, site picture, ect.
 ## Site Set-up
 Go to **Admin** and on the left side menu click on **LiveSites** and select **New**
 
-Set up at the computer end
+### Set up at the computer end
 * The folder HNET should be included in the C drive.
 The Push_Data batch file need to reflect the specific site name.  The bolded c below represents the drive the data is located on.  C: for most sites, D: for high schools.
 XXXX_DAQData should represent the site name
