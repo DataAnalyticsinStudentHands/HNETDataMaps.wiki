@@ -1,6 +1,6 @@
 ## General
 
-rsyncd is running on hnetdev.hnet.uh.edu
+rsyncd is running as a service on hnet.uh.edu
 
 [pm2](https://pm2.io/doc/en/runtime/overview/?utm_source=pm2&utm_medium=website&utm_campaign=rebranding) is running running on hnet.uh.edu. PM2 keeps a list of our processes to be able to start, restart and stop them easily. All our HNET related Meteor processes are started in the background. We use the pm2 client to interact with them. Logging is also managed by pm2.
 
