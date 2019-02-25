@@ -2,7 +2,7 @@
 
 The system reads the incoming files as they arrive and uses the incoming data folder as indicator for the site (e.g. incoming/UHCBH_DAQFactory will result in data points for site 482010570 (UH Clear Broke Highschool).
 
-The file name has to have the correct site name in it matching the site name in the folder, e.g.
+The incoming file names have to have the correct site name in it matching the site name in the folder, e.g.
 a file in incoming/UHCBH_DAQFactory should be named HNET_CBH_TCEQ_[date].txt
 
 The 10s data files that are stored in the incoming folder need a header. We are using the header information to store the data under a schema. We expect columns for flags and measurements(channels). The format for the header is as follows:
