@@ -8,7 +8,7 @@ b) Server: The backend part (each site has it's own instance) that handles data 
 
 1. Basic Flow Chart of DataMaps for handling sensor data
 
-<img src="https://www.lucidchart.com/publicSegments/view/3e6754d9-660d-49d6-a992-c093bdd35615/image.png" width="500">
+<img src="https://www.lucidchart.com/publicSegments/view/b0b1982d-ef50-4007-b73b-32652ce6ea36/image.png" width="500">
 
 
 
