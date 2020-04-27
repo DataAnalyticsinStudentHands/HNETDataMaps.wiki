@@ -11,6 +11,7 @@ mongod is running on hnet.uh.edu (mongod data folder is local)
 ### Adding a site
 1. Create an incoming data folder. That data folder needs to be listed during the site setup process in the web interface.
 2. Create a pm2 managed process description file in json format. Copy an existing one and use a different port for the Meteor app. Start new pm2 process.
+3. Update firewall rules for rsync service based on new site
 
 
 All data files stored in the NFS mount: /hnet
