@@ -10,3 +10,4 @@ It consists of 2 parts:
 
 a) Frontend client: The web interface to display, analyze and export data.
 b) Backend: Each sensor site has its own instance that handles data import and aggregation.
+
